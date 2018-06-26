@@ -5,20 +5,17 @@
     ### Debian/Ubuntu
     ```
     sudo apt-get install python3 python3-pip
-    sudo pip3 install bs4 pyqt5 lxml
     ```
 
     #### OpenSUSE
     ```
     sudo zypper install python3-pip
-    sudo pip3 install bs4 lxml pyqt5
     ```
 
     #### CentOS
     ```
     sudo yum install python34
     sudo yum install python34-pip
-    sudo pip3 install bs4 lxml pyqt5
     ```
 
 2.  运行
